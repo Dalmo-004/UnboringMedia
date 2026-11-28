@@ -1,0 +1,29 @@
+:root{--bg:#070B14;--bg2:#0E1526;--testo:#F5F7FB;--soft:rgba(245,247,251,.68);--linea:rgba(245,247,251,.14);--giallo:#FFD166;--accento:#4CC9F0}
+*{box-sizing:border-box}html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--testo);font:17px/1.65 Inter,system-ui,sans-serif}
+a{color:var(--accento)}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--linea)}
+nav{display:flex;align-items:center;gap:14px;padding:14px 0;flex-wrap:wrap}
+nav .brand{display:flex;align-items:center;gap:10px;color:var(--testo);text-decoration:none;font:900 18px Montserrat,sans-serif;letter-spacing:.06em;margin-right:auto}
+nav .brand img{width:36px;height:36px;border-radius:50%}
+nav a.link{color:var(--soft);text-decoration:none;font-size:15px}
+.hero{display:flex;gap:32px;align-items:center;padding:56px 0 40px;flex-wrap:wrap}
+.hero img{width:180px;height:180px;border-radius:50%;box-shadow:0 18px 50px rgba(0,0,0,.5)}
+.hero h1{font:900 clamp(34px,6vw,52px)/1.05 Montserrat,sans-serif;margin:0 0 12px}
+.hero h1 span{color:var(--giallo)}
+.hero p{margin:0 0 18px;color:var(--soft);max-width:520px}
+.btn{display:inline-block;padding:10px 18px;border-radius:999px;background:var(--giallo);color:#111;font-weight:700;text-decoration:none;margin:0 8px 8px 0}
+.btn.alt{background:transparent;color:var(--testo);border:1px solid var(--linea)}
+h2{font:900 26px Montserrat,sans-serif;margin:40px 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:16px}
+.card{background:var(--bg2);border-radius:16px;overflow:hidden;text-decoration:none;color:var(--testo);border:1px solid var(--linea)}
+.card img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block}
+.card span{display:block;padding:10px 12px;font-size:14px;line-height:1.35}
+.punti{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.punti div{background:var(--bg2);border:1px solid var(--linea);border-radius:16px;padding:18px}
+.punti b{display:block;font-family:Montserrat,sans-serif;margin-bottom:4px}
+.doc{padding:40px 0}.doc h1{font:900 36px Montserrat,sans-serif;margin:0 0 6px}.doc h2{font-size:21px;margin:30px 0 8px}
+.doc .data{color:var(--soft);margin:0 0 24px}
+footer{border-top:1px solid var(--linea);margin-top:56px;padding:22px 0;color:var(--soft);font-size:14px}
+footer a{color:var(--soft);margin-right:16px}
